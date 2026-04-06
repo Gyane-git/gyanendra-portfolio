@@ -1,0 +1,6 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#0c1024"/>
+  <rect x="90" y="90" width="1020" height="450" rx="24" fill="#1a1f3f" stroke="#84b6ff" stroke-opacity="0.45"/>
+  <text x="160" y="255" fill="#edf5ff" font-size="58" font-family="Arial">Ecommerce Site</text>
+  <text x="160" y="330" fill="#95c4ff" font-size="30" font-family="Arial">Product Discovery • Cart • Checkout</text>
+</svg>

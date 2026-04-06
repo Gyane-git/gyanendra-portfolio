@@ -1,0 +1,6 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#081329"/>
+  <rect x="100" y="90" width="1000" height="450" rx="24" fill="#132145" stroke="#62ffa8" stroke-opacity="0.4"/>
+  <text x="150" y="250" fill="#ecfffa" font-size="52" font-family="Arial">Hostel Management System</text>
+  <text x="150" y="320" fill="#8af8c0" font-size="28" font-family="Arial">Allocation • Billing • Occupancy</text>
+</svg>

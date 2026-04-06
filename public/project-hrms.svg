@@ -1,0 +1,6 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#090f22"/>
+  <rect x="80" y="80" width="1040" height="470" rx="24" fill="#101936" stroke="#4bd6ff" stroke-opacity="0.35"/>
+  <text x="140" y="230" fill="#dff6ff" font-size="52" font-family="Arial">Human Resource Management System</text>
+  <text x="140" y="300" fill="#7cd9ff" font-size="28" font-family="Arial">Dashboard • Attendance • Payroll</text>
+</svg>
